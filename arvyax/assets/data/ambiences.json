@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "title": "Forest Focus",
+    "tag": "Focus",
+    "durationMinutes": 3,
+    "description": "Immerse yourself in the gentle rustle of leaves and distant birdsong. Perfect for deep concentration.",
+    "imagePlaceholder": "forest",
+    "sensoryChips": ["Breeze", "Warm Light", "Binaural"],
+    "audioAsset": "assets/audio/forest.mp3"
+  },
+  {
+    "id": "2",
+    "title": "Midnight Rain",
+    "tag": "Sleep",
+    "durationMinutes": 10,
+    "description": "A steady, rhythmic downpour against a windowpane. Let the water wash away the day's stress.",
+    "imagePlaceholder": "rain",
+    "sensoryChips": ["Cool Air", "Dim Light", "Rhythmic"],
+    "audioAsset": "assets/audio/rain.mp3"
+  },
+  {
+    "id": "3",
+    "title": "Desert Calm",
+    "tag": "Calm",
+    "durationMinutes": 5,
+    "description": "The expansive silence of the high desert at dusk. A space for profound stillness.",
+    "imagePlaceholder": "desert",
+    "sensoryChips": ["Heat", "Orange Glow", "Stillness"],
+    "audioAsset": "assets/audio/desert.mp3"
+  },
+  {
+    "id": "4",
+    "title": "Ocean Reset",
+    "tag": "Reset",
+    "durationMinutes": 2,
+    "description": "Powerful waves crashing and receding. Synchronize your breath with the tide.",
+    "imagePlaceholder": "ocean",
+    "sensoryChips": ["Salt Mist", "Deep Blue", "Cyclic"],
+    "audioAsset": "assets/audio/ocean.mp3"
+  },
+  {
+    "id": "5",
+    "title": "Zen Garden",
+    "tag": "Focus",
+    "durationMinutes": 15,
+    "description": "A minimalist soundscape of raked sand and bamboo water features. Find your center.",
+    "imagePlaceholder": "zen",
+    "sensoryChips": ["Wooden", "Soft Green", "Minimalist"],
+    "audioAsset": "assets/audio/zen.mp3"
+  },
+  {
+    "id": "6",
+    "title": "Celestial Sleep",
+    "tag": "Sleep",
+    "durationMinutes": 20,
+    "description": "Ethereal pads and cosmic vibrations. A journey through the stars to a restful sleep.",
+    "imagePlaceholder": "space",
+    "sensoryChips": ["Zero Gravity", "Purple Haze", "Harmonic"],
+    "audioAsset": "assets/audio/space.mp3"
+  }
+]
